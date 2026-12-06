@@ -1,0 +1,1 @@
+import {PackageOpen} from 'lucide-react'; export default function EmptyState({text='Todavía no hay registros'}:{text?:string}){return <div className="empty"><PackageOpen size={28}/><p>{text}</p></div>}
